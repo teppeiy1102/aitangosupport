@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Build with TY - 革新的なアプリケーション</title>
-    <meta name="description" content="TYが開発した6つの革新的アプリケーション：MachoSounds、aitango、AutoPoet、はじめのAI、ニタモノ、Lyric Weaver。AI技術を活用して日常をより豊かにするアプリケーションをご紹介します。">
+    <meta name="description" content="TYが開発した12のアプリ：どこでもバスガイド、LINARY、Genba Calc、ShareNotes、mWMS、taskcalc、MachoSounds、aitango、AutoPoet、はじめのAI、ニタモノ、Lyric Weaverをご紹介します。">
     <link rel="canonical" href="#">
 <style>
     :root {
@@ -773,6 +773,84 @@
                     { title: 'プロフェッショナル品質', description: '商用楽曲レベルの自然で美しい歌詞、韻を踏む機能、英語ミックス機能' },
                     { title: '高速＆効率的', description: '数秒で完全オリジナルの歌詞が完成、何度でも再生成可能' }
                 ]
+            },
+            dokodemoBusGuide: {
+                title: 'どこでもバスガイド',
+                subtitle: 'AI音声観光ガイドアプリ',
+                icon: 'apsimage/dokodemo-busguide.jpg',
+                description: `「どこでもバスガイド」は、訪れた場所の歴史や見どころ、地元のおすすめを、親しみやすいバスガイドの語り口で案内する観光アプリです。AIが案内文と音声を生成するため、街歩きや旅行の下調べをしながら、スポットについて楽しく知ることができます。\n\n地図から場所を選んだり、現在地をもとに案内を作成したりできるほか、ガイドとのチャットで気になることを質問できます。訪問履歴や会話を保存でき、日本語・英語・中国語・フランス語に対応しています。`,
+                features: [
+                    { title: 'AI音声ガイド', description: 'バスガイドのような語り口で観光地を案内' },
+                    { title: '地図・現在地連携', description: '地図から場所を選び、周辺の情報を確認' },
+                    { title: 'ガイドとのチャット', description: '気になることをその場で質問' },
+                    { title: '訪問履歴・会話の保存', description: 'これまでの案内や会話を振り返り' },
+                    { title: '多言語対応', description: '日本語・英語・中国語・フランス語に対応' },
+                    { title: 'Web検索オプション', description: '音声ガイドや会話でWeb検索を利用可能' }
+                ]
+            },
+            linary: {
+                title: 'LINARY',
+                subtitle: 'LINEトーク分析アプリ',
+                icon: 'apsimage/linary.jpg',
+                description: `LINARYは、LINEから書き出したトーク履歴を読み込み、会話の傾向を統計やグラフ、AI分析で振り返るアプリです。メッセージ数や返信の傾向、よく使う言葉、会話が多い曜日・時間帯などを確認できます。\n\n会話の内容をアプリ内で見返したり、グループLINEを分析したりする機能にも対応しています。AIの分析結果は、会話を振り返るための参考情報として利用できます。`,
+                features: [
+                    { title: '会話統計・グラフ', description: 'メッセージ数や曜日・時間帯ごとの傾向を可視化' },
+                    { title: '返信・フレーズ分析', description: '返信時間やよく使う言葉などを確認' },
+                    { title: 'AI会話分析', description: '会話の特徴やコミュニケーション傾向を分析' },
+                    { title: '履歴の閲覧', description: '読み込んだトーク履歴をアプリ内で確認' },
+                    { title: 'グループLINE対応', description: 'グループのトーク履歴も分析' }
+                ]
+            },
+            genbaCalc: {
+                title: 'Genba Calc',
+                subtitle: '現場向け計算シートアプリ',
+                icon: 'apsimage/genba-calc.jpg',
+                description: `Genba Calcは、電卓の手軽さと表計算の機能を組み合わせた計算シートアプリです。数式や単位を使った計算、参照値のリンク、計算式の関係を示すグラフなどに対応しています。\n\nAIによる計算式の生成や、カメラ画像からの対象物カウント、QRコードを使ったシート共有など、現場や外出先での計算をサポートする機能も備えています。`,
+                features: [
+                    { title: '計算シート', description: '四則演算から複雑な式・単位設定まで対応' },
+                    { title: '値のリンク', description: '参照値を連携し、式のつながりをグラフで表示' },
+                    { title: 'AI計算支援', description: '指示から計算式を生成、画像から対象物をカウント' },
+                    { title: 'シート共有', description: '作成した計算シートをQRコードで共有' },
+                    { title: 'フラッシュ計算', description: '暗算トレーニングやそろばんシミュレーターを搭載' }
+                ]
+            },
+            shareNotes: {
+                title: 'ShareNotes',
+                subtitle: 'リアルタイム共有ノートアプリ',
+                icon: 'apsimage/sharenotes.jpg',
+                description: `ShareNotesは、ノートを友達や家族、チームメンバーと共有し、一緒に編集できる共有ノートアプリです。共有リンクやQRコードで簡単に参加でき、書式設定や画像添付にも対応しています。\n\nカレンダー・タグ・ピン留め・全文検索でノートを整理でき、家族の予定や買い物リスト、会議メモ、学習ノートなどをリアルタイムで共有できます。`,
+                features: [
+                    { title: 'リンク・QRコード共有', description: '共有リンクやQRコードからノートに参加' },
+                    { title: '共同編集', description: '家族やチームとリアルタイムでノートを編集' },
+                    { title: 'リッチテキスト・画像', description: '文字装飾や画像添付に対応' },
+                    { title: 'ノート整理', description: 'カレンダー、タグ、ピン留め、全文検索を搭載' },
+                    { title: '同期・アクセス管理', description: 'クラウド同期と共有相手のアクセス管理' }
+                ]
+            },
+            mwms: {
+                title: 'mWMS',
+                subtitle: 'ミニマルな持ち物管理アプリ',
+                icon: 'apsimage/mwms.jpg',
+                description: `mWMSは、棚や収納場所と持ち物をシンプルに管理するアプリです。アイテムの名前、写真、数量、価格などを記録し、バーコードでの登録やカテゴリ整理にも対応しています。\n\n入出庫や棚卸しの履歴を確認できるため、家の中の持ち物や収納場所を把握したい方に便利です。`,
+                features: [
+                    { title: '棚・収納管理', description: '収納スペースを棚として登録し、コードで管理' },
+                    { title: 'アイテム登録', description: '名前、写真、数量、価格などを記録' },
+                    { title: 'バーコードスキャン', description: 'バーコードからアイテムをすばやく登録' },
+                    { title: '棚卸し・履歴', description: '在庫確認や入出庫の履歴を管理' },
+                    { title: 'カテゴリ整理', description: 'カテゴリや検索で持ち物を見つけやすく整理' }
+                ]
+            },
+            taskcalc: {
+                title: 'taskcalc（testcalc）',
+                subtitle: '物流現場向け作業管理アプリ',
+                icon: 'apsimage/taskcalc.jpg',
+                description: `taskcalcは、作業量から完了予定時刻を計算し、物流現場の作業管理をサポートするアプリです。よく使う作業パターンをライブラリに保存でき、作業者ごとの能力値を設定して予測に反映できます。\n\nApp Storeでは「testcalc」として掲載されているテスト版アプリです。`,
+                features: [
+                    { title: '作業時間予測', description: '時間当たりの作業量から完了予定時刻を算出' },
+                    { title: '作業ライブラリ', description: 'よく使う作業パターンを保存して再利用' },
+                    { title: '作業者別設定', description: '作業者ごとの能力値を予測に反映' },
+                    { title: '進捗管理', description: '作業量や予定時刻をもとに現場の進捗を把握' }
+                ]
             }
         };
 
@@ -973,6 +1051,71 @@
                 <h2>Apps</h2>
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px;">
                     
+                    <!-- どこでもバスガイド -->
+                    <div class="app-hero-card" data-app="dokodemoBusGuide">
+                        <img src="apsimage/dokodemo-busguide.jpg" alt="どこでもバスガイド App Icon" class="app-icon">
+                        <h3 class="app-hero-title">どこでもバスガイド</h3>
+                        <p class="app-hero-description">AIが観光地の歴史や見どころ、地元のおすすめをバスガイドのように案内。音声ガイドやチャット、地図連携で、街歩きや旅行の下調べをサポートします。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/%E3%81%A9%E3%81%93%E3%81%A7%E3%82%82%E3%83%90%E3%82%B9%E3%82%AC%E3%82%A4%E3%83%89/id6756222382" class="download-btn" target="_blank">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yama.docodemoguide&hl=ja" class="download-btn" target="_blank">Google Play</a>
+                        </div>
+                    </div>
+
+                    <!-- LINARY -->
+                    <div class="app-hero-card" data-app="linary">
+                        <img src="apsimage/linary.jpg" alt="LINARY App Icon" class="app-icon">
+                        <h3 class="app-hero-title">LINARY</h3>
+                        <p class="app-hero-description">LINEのトーク履歴を読み込み、会話の傾向を統計・グラフ・AIで分析。大切な人やグループとのやり取りを振り返るアプリです。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/linary/id6823517994" class="download-btn" target="_blank">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yama.linary&hl=ja" class="download-btn" target="_blank">Google Play</a>
+                        </div>
+                    </div>
+
+                    <!-- Genba Calc -->
+                    <div class="app-hero-card" data-app="genbaCalc">
+                        <img src="apsimage/genba-calc.jpg" alt="Genba Calc App Icon" class="app-icon">
+                        <h3 class="app-hero-title">Genba Calc</h3>
+                        <p class="app-hero-description">電卓の手軽さと表計算の多機能さを組み合わせた計算シートアプリ。AIによる式の生成や画像からのカウント、QRコード共有にも対応します。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/genba-calc/id6769899115" class="download-btn" target="_blank">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yama.genbacalc&hl=ja" class="download-btn" target="_blank">Google Play</a>
+                        </div>
+                    </div>
+
+                    <!-- ShareNotes -->
+                    <div class="app-hero-card" data-app="shareNotes">
+                        <img src="apsimage/sharenotes.jpg" alt="ShareNotes App Icon" class="app-icon">
+                        <h3 class="app-hero-title">ShareNotes</h3>
+                        <p class="app-hero-description">ノートを家族や友達、チームとリアルタイムに共有・共同編集。リンクやQRコードで参加でき、予定やメモを一緒に整理できます。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/sharenotes/id6752740963" class="download-btn" target="_blank">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yama.sharememo&hl=ja" class="download-btn" target="_blank">Google Play</a>
+                        </div>
+                    </div>
+
+                    <!-- mWMS -->
+                    <div class="app-hero-card" data-app="mwms">
+                        <img src="apsimage/mwms.jpg" alt="mWMS App Icon" class="app-icon">
+                        <h3 class="app-hero-title">mWMS</h3>
+                        <p class="app-hero-description">棚や収納場所、持ち物をシンプルに管理するアプリ。バーコード登録や棚卸し、入出庫履歴の管理にも対応します。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/mwms/id6752399161" class="download-btn" target="_blank">App Store</a>
+                        </div>
+                    </div>
+
+                    <!-- taskcalc -->
+                    <div class="app-hero-card" data-app="taskcalc">
+                        <img src="apsimage/taskcalc.jpg" alt="taskcalc App Icon" class="app-icon">
+                        <h3 class="app-hero-title">taskcalc</h3>
+                        <p class="app-hero-description">物流現場向けの作業管理アプリ。作業量から完了時刻を予測し、作業パターンや作業者ごとの設定を管理できます（テスト版）。</p>
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com/jp/app/testcalc/id6737729741" class="download-btn" target="_blank">App Store</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.yamazaki.testapp&hl=ja" class="download-btn" target="_blank">Google Play</a>
+                        </div>
+                    </div>
+
                    <!-- ニタモノ -->
                     <div class="app-hero-card" data-app="nitamono">
                         <img src="apsimage/nitamono.png" alt="ニタモノ App Icon" class="app-icon">
@@ -1095,6 +1238,12 @@
                                     <option value="hajimenoai">はじめのAI</option>
                                     <option value="nitamono">ニタモノ</option>
                                     <option value="lyricweaver">Lyric Weaver</option>
+                                    <option value="dokodemoBusGuide">どこでもバスガイド</option>
+                                    <option value="linary">LINARY</option>
+                                    <option value="genbaCalc">Genba Calc</option>
+                                    <option value="shareNotes">ShareNotes</option>
+                                    <option value="mwms">mWMS</option>
+                                    <option value="taskcalc">taskcalc（testcalc）</option>
                                     <option value="other">その他</option>
                                 </select>
                             </div>
@@ -1233,6 +1382,44 @@
                     </div>
                 </div>
 
+                <!-- どこでもバスガイド FAQ -->
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">どこでもバスガイドはどのようなアプリですか？</h3>
+                    <div class="faq-answer">
+                        <p>観光地の歴史や見どころ、地元のおすすめなどを、AIがバスガイドのような語り口で案内するアプリです。音声ガイドや地図連携、ガイドとのチャット、訪問履歴の保存に対応し、日本語・英語・中国語・フランス語で利用できます。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">LINARYではどのような分析ができますか？</h3>
+                    <div class="faq-answer">
+                        <p>LINEから書き出したトーク履歴を読み込み、メッセージ数や返信の傾向、よく使う言葉、曜日・時間帯ごとの会話量などを確認できます。AI分析は会話を振り返るための参考情報として利用できます。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">Genba Calcはどのような計算に使えますか？</h3>
+                    <div class="faq-answer">
+                        <p>四則演算を基本に、式や値をリンクした計算シートを作成できます。AIによる式の生成や画像からの対象物カウント、QRコードでのシート共有にも対応しています。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">ShareNotesは複数人でノートを編集できますか？</h3>
+                    <div class="faq-answer">
+                        <p>はい。共有リンクやQRコードからノートを共有し、友達や家族、チームメンバーと一緒に編集できます。タグやカレンダー、全文検索を使った整理にも対応しています。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">mWMSでは何を管理できますか？</h3>
+                    <div class="faq-answer">
+                        <p>棚や収納場所と、そこに保管するアイテムを管理できます。アイテム情報の記録、バーコード登録、棚卸し、入出庫履歴の確認に対応しています。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question" aria-expanded="false">taskcalcはどのようなアプリですか？</h3>
+                    <div class="faq-answer">
+                        <p>物流現場の作業量から完了予定時刻を計算し、作業パターンや作業者ごとの設定を管理するアプリです。現在公開されているものはテスト版です。</p>
+                    </div>
+                </div>
+
                 <!-- 一般的なトラブルシューティング -->
                 <div class="faq-item">
                     <h3 class="faq-question" aria-expanded="false">アプリが正常に動作しない</h3>
@@ -1269,6 +1456,30 @@
                 <div class="version-app-info">
                     <h3>Lyric Weaver</h3>
                     <p>Version: <strong>1.0.0</strong> | Last Updated: <time datetime="2025-07-21">2025年7月21日</time> | OS: iOS 15.0+, Android 8.0+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>どこでもバスガイド</h3>
+                    <p>Version: <strong>1.7.0</strong> | Last Updated: <time datetime="2026-07-27">2026年7月27日</time> | OS: iOS 13.0+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>LINARY</h3>
+                    <p>Version: <strong>1.0.5</strong> | Last Updated: <time datetime="2026-11-26">2026年11月26日</time> | OS: iOS 13.0+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>Genba Calc</h3>
+                    <p>Version: <strong>1.1.1</strong> | Last Updated: <time datetime="2026-08-21">2026年8月21日</time> | OS: iOS 15.5+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>ShareNotes</h3>
+                    <p>Version: <strong>1.4.0</strong> | Last Updated: <time datetime="2025-10-09">2025年10月9日</time> | OS: iOS 13.0+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>mWMS</h3>
+                    <p>Version: <strong>1.0</strong> | Last Updated: <time datetime="2025-09-15">2025年9月15日</time> | OS: iOS 12.0+</p>
+                </div>
+                <div class="version-app-info">
+                    <h3>taskcalc（testcalc）</h3>
+                    <p>Version: <strong>1.0.1</strong> | Last Updated: <time datetime="2024-11-07">2024年11月7日</time> | OS: iOS 12.0+</p>
                 </div>
 
                 <div style="background: var(--card-background); border-radius: 16px; padding: 24px; margin-top: 32px; border: 1px solid var(--border-color);">
