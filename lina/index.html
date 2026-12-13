@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINARY｜そのLINE、脈あり？ オロがふたりのトークをのぞくよ</title>
+<meta name="description" content="LINEトークを読み込むだけで、相性・好意度・返信が来る時間帯まで見えるアプリ「LINARY」。水晶玉のオロが案内するよ。">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:linear-gradient(180deg,#2b1b4d 0%,#4a2b7a 55%,#7a4a9e 100%);color:#fff;min-height:100vh;padding:28px 18px 40px;text-align:center}
+  .wrap{max-width:520px;margin:0 auto}
+  .olo{width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid rgba(255,255,255,.55);box-shadow:0 8px 32px rgba(0,0,0,.35)}
+  h1{font-size:26px;line-height:1.45;margin:18px 0 8px}
+  .sub{font-size:15px;line-height:1.7;opacity:.92}
+  .shots{display:flex;gap:10px;justify-content:center;margin:24px 0 6px}
+  .shots img{width:31%;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+  .note{font-size:12.5px;opacity:.85;margin:10px 0 22px;line-height:1.6}
+  .btn{display:block;background:#fff;color:#3a2166;font-weight:700;font-size:17px;text-decoration:none;padding:16px;border-radius:999px;margin:12px auto;max-width:380px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+  .btn:active{transform:scale(.98)}
+  .feats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 6px}
+  .feats span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 13px;border-radius:999px;font-size:13px}
+  footer{font-size:12px;opacity:.75;margin-top:28px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="olo" src="olo.mp4" alt="オロ">
+  <h1>そのLINE、脈あり？<br>水晶玉のオロが、ふたりのトークをのぞいて答えるよ🔮</h1>
+  <p class="sub">LINEトークを読み込むだけで、相性・好意度・返信が来る時間帯まで、数字で見えるようになるよ。</p>
+  <div class="shots">
+    <img src="shot1.jpg" alt="診断結果のサンプル1">
+    <img src="shot2.jpg" alt="診断結果のサンプル2">
+    <img src="shot3.jpg" alt="診断結果のサンプル3">
+  </div>
+  <p class="note">これはサンプルだよ。あなたのトークは、もっと面白いはず。</p>
+  <a class="btn" id="btn-ios" href="https://apps.apple.com/app/linary/id6823517994">iPhoneで試す</a>
+  <a class="btn" id="btn-android" href="https://play.google.com/store/apps/details?id=com.yama.linary">Androidで試す</a>
+  <div class="feats">
+    <span>相性診断</span><span>好意度</span><span>MBTI推定</span><span>返信が来る時間帯</span><span>告白成功率</span><span>気持ちの変化</span><span>グループトーク対応</span>
+  </div>
+  <footer>2050年の魔法の世界から来たオロが案内する、LINEトーク分析アプリ「LINARY」だよ。</footer>
+</div>
+<script>
+  // 計測用：?from=xxx を各ストアの公式アトリビューション形式で引き継ぐ
+  // iOS: ct（キャンペーントークン）/ Android: referrer（UTM）
+  var from = (new URLSearchParams(location.search).get('from') || 'lp')
+    .replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40) || 'lp';
+  var ios = document.getElementById('btn-ios');
+  ios.href = ios.href + '?ct=' + encodeURIComponent(from);
+  var android = document.getElementById('btn-android');
+  android.href = android.href + '&referrer=' + encodeURIComponent(
+    'utm_source=threads&utm_medium=lp&utm_campaign=' + from);
+</script>
+</body>
+</html>
