@@ -24,7 +24,7 @@
 </head>
 <body>
 <div class="wrap">
-  <video class="olo" src="olo.mp4#t=0.2" autoplay muted loop playsinline aria-label="オロ"></video>
+  <video class="olo" src="olo.mp4#t=0.5" autoplay muted playsinline aria-label="オロ"></video>
   <h1>そのLINE、脈あり？<br>水晶玉のオロが、ふたりのトークをのぞいて答えるよ🔮</h1>
   <p class="sub">LINEトークを読み込むだけで、相性・好意度・返信が来る時間帯まで、数字で見えるようになるよ。</p>
   <div class="shots">
@@ -41,6 +41,14 @@
   <footer>2050年の魔法の世界から来たオロが案内する、LINEトーク分析アプリ「LINARY」だよ。</footer>
 </div>
 <script>
+  var olo = document.querySelector('.olo');
+  olo.addEventListener('ended', function () {
+    olo.currentTime = 0.5;
+    olo.play().catch(function (error) {
+      console.error('オロの動画を再生できませんでした:', error);
+    });
+  });
+
   // 計測用：?from=xxx を各ストアの公式アトリビューション形式で引き継ぐ
   // iOS: ct（キャンペーントークン）/ Android: referrer（UTM）
   var from = (new URLSearchParams(location.search).get('from') || 'lp')
